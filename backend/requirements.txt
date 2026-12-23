@@ -1,7 +1,7 @@
 amqp==5.4.2
 argon2-cffi-bindings==26.2.0
 argon2-cffi==25.1.0
-asgiref==3.13.0
+asgiref==3.14.0
 billiard==4.3.2
 celery==5.7.0
 cffi==2.1.1
@@ -10,15 +10,15 @@ click-plugins==1.1.1.2
 click-repl==0.4.1
 click==8.5.1
 django-cors-headers==4.9.0
-Django==6.1.3
+Django==6.1.4
 djangorestframework_simplejwt==5.5.1
 djangorestframework==3.18.3
 gunicorn==26.2.0
 kombu==5.7.0
-packaging==26.3
+packaging==26.4
 prompt_toolkit==3.0.53
-psycopg-binary==3.3.9
-psycopg==3.3.9
+psycopg-binary==3.3.10
+psycopg==3.3.10
 pycparser==3.12
 PyJWT==2.15.1
 python-dateutil==2.9.0.post0
@@ -30,5 +30,5 @@ typing_extensions==4.16.0
 tzdata==2026.6
 tzlocal==5.4.5
 vine==5.1.0
-wcwidth==0.9.4
+wcwidth==0.9.6
 whitenoise==6.12.0
